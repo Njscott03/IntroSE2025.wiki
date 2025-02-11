@@ -8,6 +8,8 @@ As a 'type of user', I want 'some goal' so that 'some reason'.
 As a user, I want to be able to look around the e-commerce website without an account so that I can get to browsing the catalog more quickly.
 
 
+
+
 # # # User Story #2 - Search Filters
 
 As a user, I want to be able to be able to add filters to my search so that I can find the desired items more efficiently.
