@@ -13,3 +13,7 @@ As a user, I want to be able to look around the e-commerce website without an ac
 # User Story #2 - Search Filters
 
 As a user, I want to be able to be able to add filters to my search so that I can find the desired items more efficiently.
+
+# User Story #3 - Adding a product to sell
+
+As a seller, I want to but an item up for sale so that I may potentially make money when someone buys it.
