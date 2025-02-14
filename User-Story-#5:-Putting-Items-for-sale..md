@@ -1,1 +1,0 @@
-As a Seller I want to put an item for sale so that I can potentially make money selling it.
