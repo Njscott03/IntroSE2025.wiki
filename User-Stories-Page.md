@@ -18,7 +18,7 @@ As a user, I want to be able to be able to add filters to my search so that I ca
 
 As a seller, I want to but an item up for sale so that I may potentially make money when someone buys it.
 
-# User Story #4 - Performance Requirement 1
+# User Story #4 - Performance Requirement
 
 As a web app user, I want to login/logout, search, and view product details within 3 seconds so that I can navigate the site seamlessly.
 
