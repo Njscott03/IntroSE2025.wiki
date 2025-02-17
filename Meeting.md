@@ -6,6 +6,8 @@ Minutes:
 - Noah was assigned section 3(System Features) of SRS.
 - Chandler was assigned section 4(Nonfunctional Requirements) of SRS.
 
+2/10/2025 - In class we presented our progress on the SRS and discussed the beginning preparations for Sprint 2. Each member was told they would be responsible for creating their own user stories.
+
 2/17/2025 - 
 What we need done for Sprint 2 and work assignments:
 * Each of the following diagrams needs 1-2 sentences for each diagram/section explaining logic
