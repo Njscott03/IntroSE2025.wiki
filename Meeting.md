@@ -15,11 +15,12 @@ What we need done for Sprint 2 and work assignments:
 * Task breakdown for each user story **(Each member will write task breakdown for the user story they created)**
 * Class diagram for the proposed system **()**
 * Use case diagram for each user class interacting with the system
-  - User Class **()**
-  - Cart Class **()**
-  - Order Class **()**
-  - Item Class **()**
+  - User Class **(Caleb)**
+  - Cart Class **(Caleb)**
+  - Order Class **(Caleb)**
+  - Item Class **(Caleb)**
 * Architecture diagram for the proposed system **()**
+* Component-level design diagrams **()**
 * Meaningful commits **(Every team member)**
 * Discussion in repo/code review for each pull request **(Every team member)**
 
