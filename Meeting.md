@@ -20,6 +20,6 @@ What we need done for Sprint 2 and work assignments:
   - Order Class **()**
   - Item Class **()**
 * Architecture diagram for the proposed system **()**
-* Meaningful commits **()**
-* Discussion in repo/code review for each pull request **()**
+* Meaningful commits **(Every team member)**
+* Discussion in repo/code review for each pull request **(Every team member)**
 
