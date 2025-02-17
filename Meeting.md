@@ -11,7 +11,7 @@ Minutes:
 2/17/2025 - 
 What we need done for Sprint 2 and work assignments:
 * Each of the following diagrams needs 1-2 sentences for each diagram/section explaining logic **(Each member will explain the logic for the diagram they create)**
-* Activity functional diagram, activity/swimlane diagrams, and sequence diagrams for each one of the user stories **(Each member will create the diagrams for the user story they created)**
+* Activity functional diagram, activity/swimlane (maybe the same as activity functional diagram) diagrams, and sequence diagrams for each one of the user stories **(Each member will create the diagrams for the user story they created)**
 * Task breakdown for each user story **(Each member will write task breakdown for the user story they created)**
 * Class diagram for the proposed system **(Noah)**
 * Use case diagram for each user class interacting with the system
