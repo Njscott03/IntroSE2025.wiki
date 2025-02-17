@@ -3,12 +3,9 @@ Templates for User Stories:
 As a 'who', I want 'what', so that 'why'.
 As a 'type of user', I want 'some goal' so that 'some reason'.
 
-# User Story #1 - Browsing Without Account
+# User Story #1 - Account Management
 
-As a user, I want to be able to look around the e-commerce website without an account so that I can get to browsing the catalog more quickly.
-
-
-
+As a user, I want to be able to register an account on the site with a username and password so that I am able to save my cart rather than starting with an empty cart every time. I then want to be able to login using that username and password and logout so that I am able to actually access my created account.
 
 # User Story #2 - Search Filters
 
