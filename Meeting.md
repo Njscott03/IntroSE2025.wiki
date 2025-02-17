@@ -19,7 +19,7 @@ What we need done for Sprint 2 and work assignments:
   - Cart Class **(Caleb)**
   - Order Class **(Caleb)**
   - Item Class **(Caleb)**
-* Architecture diagram for the proposed system **()**
+* Architecture diagram for the proposed system **(Chandler)**
 * Component-level design diagrams **()**
 * Meaningful commits **(Every team member)**
 * Discussion in repo/code review for each pull request **(Every team member)**
