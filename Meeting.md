@@ -1,5 +1,7 @@
 Minutes:
 
+1/27/2025 - In class introduced ourselves and decided to join group #3 together (Noah, Terrance, Caleb, and Chandler). We talked amongst ourselves, joined a discord server, and set up a GitHub repository.
+
 2/3/2025 - In class we decided which languages we are going to use (Django for back end) (HTML and JavaScript front end). We assigned sections of the SRS to each group member.
 - Caleb was assigned Section 1(Introduction) of SRS.
 - Terrance was assigned Section 2(Overall Description) of SRS.
