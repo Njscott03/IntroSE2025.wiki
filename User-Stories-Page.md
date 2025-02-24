@@ -86,3 +86,9 @@ As a seller, I want to be able to view all of the items I have sold in order to 
 # Seller Story #5 - Responding to Refund Request
 
 As a seller, I want to be able to confirm or deny a refund request in case a buyer requests one and I believe it is legitimate or not.
+
+# Admin Story #1 - Viewing User Accounts
+
+As an admin, I want to be able to view all accounts of users in order to moderate their actions.
+
+# Admin Story #2 - Approving/Denying New Users
