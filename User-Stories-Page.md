@@ -62,7 +62,18 @@ As a buyer, I want to be able to request a refund for any item purchased so that
 
 As a seller, I want to put an item up for sale so that I may potentially make money when someone buys it.
 
+# Seller Story #2 - Altering item details
 
+As a seller, I want to be able to change the details of an item I have listed so that the listing properly represents what I am selling.
 
+# Seller Story #3 - Removing item listing
 
+As a seller, I want to be able to remove an item for sale from the site in case I change my mind about selling it.
 
+# Seller Story #4 - Viewing sold items
+
+As a seller, I want to be able to view all of the items I have sold in order to maintain my records.
+
+# Seller Story #5 - Responding to refund request
+
+As a seller, I want to be able to confirm or deny a refund request in case a buyer requests one and I believe it is legitimate or not.
