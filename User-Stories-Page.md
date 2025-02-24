@@ -58,6 +58,11 @@ As a buyer, I want to be able to view all of my past purchases so that I can ref
 
 As a buyer, I want to be able to request a refund for any item purchased so that I am not stuck with a product in case it breaks or does not work as intended.
 
+# Seller Story #1 - Adding item to sell
+
+As a seller, I want to put an item up for sale so that I may potentially make money when someone buys it.
+
+
 
 
 
