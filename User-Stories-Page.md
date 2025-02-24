@@ -3,6 +3,9 @@ Templates for User Stories:
 As a 'who', I want 'what', so that 'why'.
 As a 'type of user', I want 'some goal' so that 'some reason'.
 
+# PERFORMANCE USER STORY (Chandler) - Performance Requirement
+As a web app user, I want to login/logout, search, and view product details within 3 seconds so that I can navigate the site seamlessly.
+
 # User Story #1 - Register Account
 
 As a user, I want to be able to register an account on the site with a username and password so that I am able to keep my cart and any other preferences set on any future visits to the site.
