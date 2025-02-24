@@ -3,9 +3,6 @@ Templates for User Stories:
 As a 'who', I want 'what', so that 'why'.
 As a 'type of user', I want 'some goal' so that 'some reason'.
 
-# Performance User Story - Performance Requirement
-As a web app user, I want to login/logout, search, and view product details within 3 seconds so that I can navigate the site seamlessly.
-
 # User Story #1 - Register Account
 
 As a user, I want to be able to register an account on the site with a username and password so that I am able to keep my cart and any other preferences set on any future visits to the site.
@@ -25,6 +22,18 @@ As a user, I want to be able to log in to my account so that I can view the webs
 # User Story #5 - Log Out
 
 As a user, I want to be able to log out of my account so that multiple users do not have to share the same account if multiple users are using the same computer.
+
+# User Story #6- Performance Requirement
+
+As a web app user, I want to login/logout, search, and view product details within 3 seconds so that I can navigate the site seamlessly.
+
+# User Story #7 - Safety and Security
+
+As a web app user, my session should expire after 30 mins of inactivity to ensure data integrity/cybersecurity principles.
+
+# User Story #8 - Safety and Security 
+
+As a web app user, when taking critical actions, I should be prompted with a consent pop-up message to add a safeguard against unintentional, irreversible actions.
 
 # Buyer Story 1 - Search Functionality
 
