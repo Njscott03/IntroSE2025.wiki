@@ -33,3 +33,17 @@ What we need done for Sprint 2 and work assignments:
 In class we got back our graded rubric for Sprint 1 and corrected any points that we had lost. We lost points for not having any issues (so we added some), we lost points for our repository only showing 3 contributors (so we made sure that Chandler added something to the READ.ME), we lost points for being vague in the description of our READ.ME (that was what Chandler added to the READ.ME), and we lost points for not having at least one meeting per week (so we made sure to include our 1/27 meeting in this section of the wiki).
 
 We attempted to go ahead and decide which user stories each of us would create diagrams for, but there seems to be some confusion in that process and we will have to get clarification later. Over the next week, we will begin to work on our diagrams.
+
+To Be Finished:
+* Sprint 1 revisions **high priority**
+* UML Sequence, State, Activity Diagrams for User Stories (State and Activity can be combined) **Number of User Stories TBD by Lam**
+* Class diagram for the proposed system **(Noah)**
+* Use case diagram for each user class interacting with the system
+  - User Class **(Caleb)**
+  - Cart Class **(Caleb)**
+  - Order Class **(Caleb)**
+  - Item Class **(Caleb)**
+* Architecture diagram for the proposed system **(Chandler)**
+* Component-level design diagrams **(Terrance)**
+* Meaningful commits **(Every team member)**
+* Discussion in repo/code review for each pull request **(Every team member)**
