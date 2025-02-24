@@ -91,4 +91,22 @@ As a seller, I want to be able to confirm or deny a refund request in case a buy
 
 As an admin, I want to be able to view all accounts of users in order to moderate their actions.
 
-# Admin Story #2 - Approving/Denying New Users
+# Admin Story #2 - Approving/Blocking Users
+
+As an admin, I want to be able to approve and block user accounts to control who has access to certain system features.
+
+# Admin Story #3 - Viewing Transactions
+
+As an admin, I want to be able to view all transactions that occur on the site in order to monitor illicit activity.
+
+# Admin Story #4 - Canceling Transactions
+
+As an admin, I want to be able to cancel transactions in order to stop activity that goes against the terms of service.
+
+# Admin Story #5 - Viewing Refund Requests
+
+As an admin, I want to be able to view all refund requests in order to investigate buyer/seller disputes.
+
+# Admin Story #6 - Responding to Refund Request
+
+As an admin, I want to be able to confirm or deny refund requests in order to step in if the buyer and seller disagree with the refund.
