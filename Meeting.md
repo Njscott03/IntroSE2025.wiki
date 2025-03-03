@@ -47,3 +47,6 @@ To Be Finished:
 * Component-level design diagrams **(Terrance)**
 * Meaningful commits **(Every team member)**
 * Discussion in repo/code review for each pull request **(Every team member)**
+
+3/3/2025 - 
+In class we got together and made sure that we had all of the work divvied up (yes that's how you spell divvied). We spent some time working on our designated diagrams and then headed out.
