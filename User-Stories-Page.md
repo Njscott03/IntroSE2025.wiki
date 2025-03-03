@@ -70,6 +70,7 @@ As a buyer, I want to be able to request a refund for any item purchased so that
 # Seller Story #1 - Adding Item for Sell
 
 As a seller, I want to put an item up for sale so that I may potentially make money when someone buys it.
+![Swimlane Diagram for Seller Story #1](https://github.com/Njscott03/IntroSE2025/blob/main/Diagrams/Seller1Swimlane.png)
 
 # Seller Story #2 - Altering Item Details
 
@@ -111,4 +112,4 @@ As an admin, I want to be able to view all refund requests in order to investiga
 
 As an admin, I want to be able to confirm or deny refund requests in order to step in if the buyer and seller disagree with the refund.
 
-![Swimlane Diagram for Seller Story #1](https://github.com/Njscott03/IntroSE2025/blob/main/Diagrams/Seller1Swimlane.png)
+![Component Diagram](https://github.com/Njscott03/IntroSE2025/blob/main/Diagrams/component.png)
