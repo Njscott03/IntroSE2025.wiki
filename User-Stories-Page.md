@@ -110,3 +110,5 @@ As an admin, I want to be able to view all refund requests in order to investiga
 # Admin Story #6 - Responding to Refund Request
 
 As an admin, I want to be able to confirm or deny refund requests in order to step in if the buyer and seller disagree with the refund.
+
+![Swimlane Diagram for Seller Story #1](https://github.com/Njscott03/IntroSE2025/blob/main/Diagrams/Seller1Swimlane.png)
