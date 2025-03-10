@@ -112,4 +112,7 @@ As an admin, I want to be able to view all refund requests in order to investiga
 
 As an admin, I want to be able to confirm or deny refund requests in order to step in if the buyer and seller disagree with the refund.
 
+# Admin Story #7 - Removing Item Listing
+As an admin, I want to be able to remove an item for sale that violates the terms of service of the site.
+
 ![Component Diagram](https://github.com/Njscott03/IntroSE2025/blob/main/Diagrams/component.png)
