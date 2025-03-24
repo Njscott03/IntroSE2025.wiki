@@ -56,6 +56,7 @@ We discussed what is expected for Sprint 3 and the presentation on April 7th. Wi
 
 3/24/2025 - 
 With the whole group present, we begun planning out what we hope to achieve before April 7th.
+
 To be Finished:
 * Test plan document
 * Frontend for the landing page and login screen (by next week)
