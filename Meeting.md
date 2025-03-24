@@ -50,3 +50,13 @@ To Be Finished:
 
 3/3/2025 - 
 In class we got together and made sure that we had all of the work divvied up (yes that's how you spell divvied). We spent some time working on our designated diagrams and then headed out.
+
+3/17/2025 -
+We discussed what is expected for Sprint 3 and the presentation on April 7th. With 50% of the site necessary to be finished, we planned to have the core functionality done so that the website is at minimum functional.
+
+3/24/2025 - 
+With the whole group present, we begun planning out what we hope to achieve before April 7th.
+To be Finished:
+* Test plan document
+* Frontend for the landing page and login screen (by next week)
+* Backend for account creation and login/logout (by next week)
