@@ -61,3 +61,6 @@ To be Finished:
 * Test plan document
 * Frontend for the landing page and login screen (by next week)
 * Backend for account creation and login/logout (by next week)
+
+4/14/2025 - 
+With the whole group present again, we took a look at everything needed for Sprint 4, the High Level Design Document, and learned about overleaf/IEEE
